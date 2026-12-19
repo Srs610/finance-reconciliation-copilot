@@ -198,12 +198,4 @@ excel/Finance_Reconciliation_Copilot_Workbook.xlsx
 
 Finance controls should be deterministic and auditable first. AI/LLM should explain and summarize exceptions, not directly post journal entries without human approval.
 
-## Author
 
-Srishti Shimpi — Technical Project Manager / Business Analyst focused on ERP finance systems, Salesforce, SQL/BI, process improvement, and AI automation.
-
-## LinkedIn assets
-
-- Friendly interactive dashboard: `frontend/dashboard.html`
-- LinkedIn carousel PDF: `assets/linkedin-carousel/Finance_Reconciliation_Copilot_LinkedIn_Carousel.pdf`
-- LinkedIn post copy: `LINKEDIN_POST.md`
