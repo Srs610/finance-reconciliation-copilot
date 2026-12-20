@@ -8,7 +8,11 @@ A portfolio prototype that simulates multi-channel order-to-cash settlement reco
 
 > **Honest scope:** This project uses synthetic data only. It is not a production ERP implementation, does not use confidential employer data, and does not claim real savings. The $31,673.23 below is **exposure needing review**, not confirmed loss or savings.
 
-![Dashboard preview](assets/dashboard-preview.png)
+![Dashboard preview](assets/dashboard-preview.svg)
+
+## Live dashboard
+
+**[Open the live dashboard](https://srs610.github.io/finance-reconciliation-copilot/)** — no download needed, it opens in your browser.
 
 ## Demo results
 
@@ -18,7 +22,7 @@ A portfolio prototype that simulates multi-channel order-to-cash settlement reco
 | Channels | 4 |
 | Company codes | 3 |
 | ERP postings | 8,213 |
-| Orders with exceptions | 240 |
+| Orders with issues | 240 |
 | Exception rate | 12.0% |
 | Exposure amount | $31,673.23 |
 | Critical/High exceptions | 14 |
@@ -198,4 +202,12 @@ excel/Finance_Reconciliation_Copilot_Workbook.xlsx
 
 Finance controls should be deterministic and auditable first. AI/LLM should explain and summarize exceptions, not directly post journal entries without human approval.
 
+## Author
 
+Srishti Shimpi — Technical Project Manager / Business Analyst focused on ERP finance systems, Salesforce, SQL/BI, process improvement, and AI automation.
+
+## LinkedIn assets
+
+- Friendly interactive dashboard: `frontend/dashboard.html`
+- LinkedIn carousel PDF: `assets/linkedin-carousel/Finance_Reconciliation_Copilot_LinkedIn_Carousel.pdf`
+- LinkedIn post copy: `LINKEDIN_POST.md`
